@@ -4,6 +4,7 @@ category: utilities
 name: Homepage
 version: "1.0.0"
 tagline: Espaço disponível dos HDs externos
+icon: https://raw.githubusercontent.com/guifedel/pubflix-umbrel-store/main/pubflix-homepage/icon.svg
 description: >-
   Painel minimalista para monitorizar o espaço livre de cada HD externo
   conectado ao servidor.
